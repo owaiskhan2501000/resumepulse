@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# next.js
+.next/
+out/
+next-env.d.ts
+
+# production
+build
+dist
+
+# env / local
+.env
+.env*.local
+.vercel
+
+# logs / misc
+*.log
+npm-debug.log*
+.DS_Store
+*.tsbuildinfo
+.pm2/
+
+# archives
+*.zip
+*.tar.gz
