@@ -70,6 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
+        <meta name="impact-site-verification" {...({ value: "3c9ab2e2-e22a-45b5-85b6-c41a40116ddb" } as Record<string, string>)} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       </head>
       <body>{children}</body>
