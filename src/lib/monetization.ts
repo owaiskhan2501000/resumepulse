@@ -1,19 +1,14 @@
 /**
  * Central place for everything you will want to edit before launch:
  * site identity, support link, and the "Recommended Resources" cards.
- *
- * - Set NEXT_PUBLIC_SITE_URL (and optionally NEXT_PUBLIC_SUPPORT_URL) in your
- *   Vercel Environment Variables, or edit the fallbacks below.
- * - Once your affiliate accounts (Kickresume, Teal, Grammarly, Coursera, Gumroad)
- *   are approved, paste your tracking URLs below and set `sponsored: true`.
  */
 
 export const SITE_CONFIG = {
   siteName: "ResumePulse",
   /** Public canonical URL, no trailing slash. Used for SEO, share links and the PNG watermark. */
-  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || "https://resumepulse.vercel.app").replace(/\/+$/, ""),
-  /** "Support Free Tool" destination (replace with Buy Me a Coffee / Ko-fi once created). */
-  supportUrl: process.env.NEXT_PUBLIC_SUPPORT_URL || "https://owais-portfolio-web.vercel.app",
+  siteUrl: (process.env.NEXT_PUBLIC_SITE_URL || "https://resumepulse-eight.vercel.app").replace(/\/+$/, ""),
+  /** "Support Free Tool" destination pointing to your Gumroad ATS Template Pack. */
+  supportUrl: process.env.NEXT_PUBLIC_SUPPORT_URL || "https://owaiskhan84.gumroad.com/l/ats-resume-pack",
   tagline: "Privacy-first ATS resume matcher & roaster",
   /** Contact address shown on the Privacy and Terms pages. */
   contactEmail: "owaiskhan2501000@gmail.com",
@@ -25,20 +20,18 @@ export interface RecommendedTool {
   tagline: string;
   badge: string;
   ctaLabel: string;
-  /** Replace with your affiliate tracking link once approved. */
   url: string;
-  /** Set to true once you add an affiliate / paid link (adds rel="sponsored"). */
   sponsored: boolean;
 }
 
 export const RECOMMENDED_TOOLS: RecommendedTool[] = [
   {
     id: "ats-template-pack",
-    title: "ATS-Friendly Resume Templates",
-    tagline: "Clean, single-column templates that ATS parsers read accurately without layout errors.",
-    badge: "Templates",
-    ctaLabel: "Browse templates",
-    url: "https://www.kickresume.com/en/templates/",
+    title: "ATS-Proof Resume Template Pack (2026)",
+    tagline: "3 single-column editable .docx templates + Action-Verb Cheat Sheet built to pass modern ATS parsers.",
+    badge: "$9 Pack",
+    ctaLabel: "Get the template pack",
+    url: "https://owaiskhan84.gumroad.com/l/ats-resume-pack",
     sponsored: false,
   },
   {
@@ -61,7 +54,7 @@ export const RECOMMENDED_TOOLS: RecommendedTool[] = [
   },
 ];
 
-/** Hostname for display, e.g. "resumepulse.vercel.app". */
+/** Hostname for display, e.g. "resumepulse-eight.vercel.app". */
 export function siteHost(): string {
   try {
     return new URL(SITE_CONFIG.siteUrl).host;
